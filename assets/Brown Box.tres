@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://dpgwif1xttr1y"]
+
+[ext_resource type="Texture2D" uid="uid://pa1oicde5lfv" path="res://assets/FairytaleUI.png" id="1_rtjqa"]
+
+[resource]
+atlas = ExtResource("1_rtjqa")
+region = Rect2(241, 257, 14, 14)

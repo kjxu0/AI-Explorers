@@ -1,0 +1,229 @@
+[gd_scene load_steps=22 format=3 uid="uid://cqyyrhryag28o"]
+
+[ext_resource type="Texture2D" uid="uid://bywa2gmyumjp4" path="res://assets/Mage Tower.png" id="1_0ey5n"]
+[ext_resource type="PackedScene" uid="uid://bxxuvkyexd351" path="res://scenes/GirlObject.tscn" id="2_mh7yi"]
+[ext_resource type="Texture2D" uid="uid://bl8gllrvvl3dg" path="res://assets/FoxJump.png" id="4_y0kqj"]
+[ext_resource type="Script" uid="uid://b0q6av82fwqau" path="res://scripts/animal_idle_animation.gd" id="5_i7ufr"]
+[ext_resource type="Script" uid="uid://dbb37p78e3rd" path="res://scripts/mage.gd" id="6_i7ufr"]
+[ext_resource type="Texture2D" uid="uid://cicw4skibsunk" path="res://assets/mage.png" id="7_yllsn"]
+[ext_resource type="Script" uid="uid://b131dwipef2im" path="res://scripts/ChallengeScene.gd" id="8_yllsn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjek0"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8v5la"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1vcf"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd6fs"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2lj14"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43hip"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1o1rn"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fiae7"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qrrq"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fufxv"]
+atlas = ExtResource("4_y0kqj")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yllsn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mjek0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8v5la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1vcf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd6fs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2lj14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43hip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1o1rn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fiae7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qrrq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fufxv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iop1g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_yllsn")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eye8a"]
+
+[sub_resource type="FontFile" id="FontFile_yllsn"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[node name="Logic Valley" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_0ey5n")
+
+[node name="Girl" parent="." groups=["player"] instance=ExtResource("2_mh7yi")]
+position = Vector2(4, -72.00001)
+scale = Vector2(0.73286647, 0.738203)
+
+[node name="Camera2D" type="Camera2D" parent="Girl"]
+position = Vector2(5.4580383, 4.0639267)
+scale = Vector2(1, 0.9976609)
+zoom = Vector2(2, 2)
+
+[node name="Fox" type="Node2D" parent="Girl"]
+texture_filter = 1
+position = Vector2(433.9126, 302.0849)
+scale = Vector2(1.3645048, 1.3546407)
+
+[node name="FoxAnimation" type="AnimatedSprite2D" parent="Girl/Fox"]
+position = Vector2(-284.00003, -233.00002)
+scale = Vector2(1.6673666, 2.0160248)
+sprite_frames = SubResource("SpriteFrames_yllsn")
+flip_h = true
+script = ExtResource("5_i7ufr")
+
+[node name="Mage" type="Area2D" parent="."]
+position = Vector2(11, -2)
+script = ExtResource("6_i7ufr")
+dialog_ui_path = NodePath("../CanvasLayer/DialogueUI")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Mage"]
+position = Vector2(-122, 212)
+scale = Vector2(0.055344187, 0.049140356)
+sprite_frames = SubResource("SpriteFrames_iop1g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Mage"]
+position = Vector2(-124, 216)
+scale = Vector2(8.107072, -3.5570464)
+shape = SubResource("CircleShape2D_eye8a")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="DialogueUI" type="Control" parent="CanvasLayer"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_left = 196.0
+offset_top = 87.0
+offset_right = 236.0
+offset_bottom = 127.0
+
+[node name="Panel" type="PanelContainer" parent="CanvasLayer/DialogueUI"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/DialogueUI/Panel"]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="CanvasLayer/DialogueUI/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="BodyLabel" type="Label" parent="CanvasLayer/DialogueUI/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="HintLabel" type="Label" parent="CanvasLayer/DialogueUI/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="Challenge UI" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("8_yllsn")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Challenge UI"]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 78.0
+offset_right = 293.0
+offset_bottom = 200.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Challenge UI/MarginContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.15307656, 0.15307653, 0.15307653, 1)
+theme_override_fonts/font = SubResource("FontFile_yllsn")
+text = "Logic Valley Challenge
+"
+
+[node name="StoryLabel" type="Label" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2357319, 0.23573193, 0.2357319, 1)
+
+[node name="QuestionLabel" type="Label" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18717614, 0.18717614, 0.18717614, 1)
+
+[node name="AnswersBox" type="VBoxContainer" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="FeedbackLabel" type="Label" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "\"\""
+
+[node name="WrongOptionsRow" type="HBoxContainer" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+
+[node name="RetrainButton" type="Button" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer/WrongOptionsRow"]
+layout_mode = 2
+
+[node name="SkipButton" type="Button" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer/WrongOptionsRow"]
+layout_mode = 2
+
+[node name="ContinueButton" type="Button" parent="CanvasLayer/Challenge UI/MarginContainer/VBoxContainer"]
+visible = false
+layout_mode = 2

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5wotthv7ameo"]
+
+[ext_resource type="Script" uid="uid://4tv1k5dtlrci" path="res://scripts/music.gd" id="1_khwbh"]
+[ext_resource type="AudioStream" uid="uid://yjsbbuvxkga7" path="res://music/04 - Silent Forest.mp3" id="2_3e3qe"]
+
+[node name="Music" type="Node"]
+script = ExtResource("1_khwbh")
+
+[node name="BGMPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_3e3qe")
+volume_db = -8.0

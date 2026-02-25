@@ -1,0 +1,59 @@
+[gd_scene load_steps=10 format=3 uid="uid://bxxuvkyexd351"]
+
+[ext_resource type="Script" uid="uid://p6wkqqfyd1b5" path="res://scripts/girl_object.gd" id="1_k26k8"]
+[ext_resource type="Texture2D" uid="uid://cylexeg00wiij" path="res://assets/Girl Idle.png" id="1_y7eaw"]
+[ext_resource type="Script" uid="uid://b0q6av82fwqau" path="res://scripts/animal_idle_animation.gd" id="2_k26k8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38hxv"]
+atlas = ExtResource("1_y7eaw")
+region = Rect2(300, 0, 100, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvhm0"]
+atlas = ExtResource("1_y7eaw")
+region = Rect2(200, 0, 100, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hx2jc"]
+atlas = ExtResource("1_y7eaw")
+region = Rect2(100, 0, 100, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yjpdg"]
+atlas = ExtResource("1_y7eaw")
+region = Rect2(0, 0, 100, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0wp05"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38hxv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvhm0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hx2jc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yjpdg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_k26k8"]
+
+[node name="Girl" type="CharacterBody2D"]
+scale = Vector2(1, 1.0023446)
+script = ExtResource("1_k26k8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_0wp05")
+frame = 3
+frame_progress = 0.6860991
+flip_h = true
+script = ExtResource("2_k26k8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 13.967253)
+scale = Vector2(1.1227009, 1.164732)
+shape = SubResource("CapsuleShape2D_k26k8")

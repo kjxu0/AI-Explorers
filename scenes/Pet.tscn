@@ -1,0 +1,96 @@
+[gd_scene load_steps=14 format=3 uid="uid://g5b6yioe33a4"]
+
+[ext_resource type="Texture2D" uid="uid://bl8gllrvvl3dg" path="res://assets/FoxJump.png" id="1_am51l"]
+[ext_resource type="Script" uid="uid://b0q6av82fwqau" path="res://scripts/animal_idle_animation.gd" id="2_rm00g"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjek0"]
+atlas = ExtResource("1_am51l")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8v5la"]
+atlas = ExtResource("1_am51l")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1vcf"]
+atlas = ExtResource("1_am51l")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd6fs"]
+atlas = ExtResource("1_am51l")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2lj14"]
+atlas = ExtResource("1_am51l")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43hip"]
+atlas = ExtResource("1_am51l")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1o1rn"]
+atlas = ExtResource("1_am51l")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fiae7"]
+atlas = ExtResource("1_am51l")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qrrq"]
+atlas = ExtResource("1_am51l")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fufxv"]
+atlas = ExtResource("1_am51l")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_js7nf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mjek0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8v5la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1vcf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd6fs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2lj14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43hip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1o1rn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fiae7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qrrq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fufxv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="Pet" type="Node"]
+
+[node name="Fox" type="Node2D" parent="."]
+texture_filter = 1
+position = Vector2(256, 150)
+
+[node name="FoxAnimation" type="AnimatedSprite2D" parent="Fox"]
+position = Vector2(-2.4682007, 4.058197)
+scale = Vector2(16.754585, 21.35384)
+sprite_frames = SubResource("SpriteFrames_js7nf")
+frame = 6
+frame_progress = 0.17758329
+script = ExtResource("2_rm00g")

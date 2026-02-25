@@ -1,0 +1,72 @@
+[
+  {
+    "story": "Your AI buddy sees signs on the path.",
+    "prompt": "Which shape has 3 sides?",
+    "answers": ["Circle", "Triangle", "Square", "Rectangle"],
+    "correct_index": 1,
+    "skill": "symbols_shapes"
+  },
+  {
+    "story": "The bridge lights follow a pattern.",
+    "prompt": "What comes next? 1, 2, 3, __",
+    "answers": ["2", "3", "4", "5"],
+    "correct_index": 2,
+    "skill": "patterns_numbers"
+  },
+  {
+    "story": "Your AI buddy sorts treasure.",
+    "prompt": "Which one is a circle?",
+    "answers": ["Ball", "Box", "Book", "Door"],
+    "correct_index": 0,
+    "skill": "classification_shapes"
+  },
+  {
+    "story": "A robot needs help choosing.",
+    "prompt": "Which number is bigger?",
+    "answers": ["2", "5", "1", "3"],
+    "correct_index": 1,
+    "skill": "comparison_numbers"
+  },
+  {
+    "story": "The path uses symbols instead of words.",
+    "prompt": "Which symbol means STOP?",
+    "answers": ["Green circle", "Red octagon", "Blue square", "Yellow star"],
+    "correct_index": 1,
+    "skill": "symbols_meaning"
+  },
+  {
+    "story": "Your buddy lines things up.",
+    "prompt": "Which comes first?",
+    "answers": ["Third", "First", "Last", "Middle"],
+    "correct_index": 1,
+    "skill": "ordering"
+  },
+  {
+    "story": "The door opens with the right match.",
+    "prompt": "Which two are the same?",
+    "answers": ["Square & Circle", "Triangle & Triangle", "Star & Heart", "Box & Ball"],
+    "correct_index": 1,
+    "skill": "matching"
+  },
+  {
+    "story": "Your AI buddy follows simple rules.",
+    "prompt": "If you see red, stop. The light is red. What do you do?",
+    "answers": ["Go", "Stop", "Jump", "Run"],
+    "correct_index": 1,
+    "skill": "rule_following"
+  },
+  {
+    "story": "A pattern is painted on the wall.",
+    "prompt": "What comes next? 🔵 🔴 🔵 🔴 __",
+    "answers": ["🔴", "🔵", "🟢", "🟡"],
+    "correct_index": 0,
+    "skill": "patterns_visual"
+  },
+  {
+    "story": "The final gate checks learning.",
+    "prompt": "Which one does NOT belong?",
+    "answers": ["Dog", "Cat", "Bird", "Car"],
+    "correct_index": 3,
+    "skill": "classification_objects"
+  }
+]

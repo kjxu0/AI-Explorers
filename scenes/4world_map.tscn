@@ -1,0 +1,324 @@
+[gd_scene load_steps=7 format=3 uid="uid://mcvhmfyphodw"]
+
+[ext_resource type="Texture2D" uid="uid://hsmoab2xtu50" path="res://assets/Blue background.png" id="1_ct458"]
+[ext_resource type="Script" uid="uid://dxwkq5h2mdc0u" path="res://scripts/worldmapmenu.gd" id="1_ndff8"]
+[ext_resource type="FontFile" uid="uid://432wsskgqsa6" path="res://fonts/PeaberryBase.ttf" id="2_ndff8"]
+[ext_resource type="Texture2D" uid="uid://c0y2243wi27kh" path="res://assets/Cropped Island.png" id="3_ft5kt"]
+[ext_resource type="Texture2D" uid="uid://bteprwdmx7yju" path="res://assets/Lock.png" id="4_rh43w"]
+
+[sub_resource type="FontVariation" id="FontVariation_qj3iy"]
+base_font = ExtResource("2_ndff8")
+
+[node name="World Map" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ndff8")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+offset_right = 1536.0
+offset_bottom = 1024.0
+scale = Vector2(0.60332954, 0.41849655)
+texture = ExtResource("1_ct458")
+
+[node name="Shadow" type="Label" parent="Background"]
+layout_mode = 0
+offset_left = 407.73737
+offset_top = 43.95338
+offset_right = 850.7373
+offset_bottom = 126.953354
+scale = Vector2(2.296399, 2.7221658)
+theme_override_colors/font_color = Color(0.21950102, 0.21950102, 0.21950102, 1)
+theme_override_fonts/font = SubResource("FontVariation_qj3iy")
+theme_override_font_sizes/font_size = 60
+text = "World Map"
+
+[node name="Title" type="Label" parent="Background"]
+layout_mode = 0
+offset_left = 408.5415
+offset_top = 21.505554
+offset_right = 851.54144
+offset_bottom = 104.50554
+scale = Vector2(2.296399, 2.9105282)
+theme_override_colors/font_color = Color(0.7969594, 0.90225786, 0.9726766, 1)
+theme_override_fonts/font = SubResource("FontVariation_qj3iy")
+theme_override_font_sizes/font_size = 60
+text = "World Map"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.99593467, 0.70916873)
+vertical_scroll_mode = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 360
+
+[node name="Island 1 (Logiv Valley)" type="Control" parent="ScrollContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Hidden Button" type="Button" parent="ScrollContainer/HBoxContainer/Island 1 (Logiv Valley)"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 119.48576
+offset_top = 248.17787
+offset_right = 127.48576
+offset_bottom = 256.17786
+scale = Vector2(14.90113, 18.870518)
+
+[node name="PNG" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 1 (Logiv Valley)"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 66.2694
+offset_top = 128.31926
+offset_right = 640.5144
+offset_bottom = 333.8523
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.09177795, 0.16407906)
+size_flags_horizontal = 3
+texture = ExtResource("3_ft5kt")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Logiv Valley Text" type="Label" parent="ScrollContainer/HBoxContainer/Island 1 (Logiv Valley)"]
+layout_mode = 0
+offset_left = 124.506165
+offset_top = 507.6366
+offset_right = 567.5061
+offset_bottom = 590.6366
+scale = Vector2(0.28335527, 0.45636192)
+theme_override_colors/font_color = Color(0.053631708, 0.17540768, 0.2446172, 1)
+theme_override_fonts/font = SubResource("FontVariation_qj3iy")
+theme_override_font_sizes/font_size = 60
+text = "Logic Valley"
+
+[node name="Island 2" type="Control" parent="ScrollContainer/HBoxContainer"]
+modulate = Color(0.581033, 0.58103293, 0.5810329, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Island" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 2"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 66.15931
+offset_top = 128.31924
+offset_right = 640.40424
+offset_bottom = 333.85223
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.09177795, 0.16407906)
+size_flags_horizontal = 3
+texture = ExtResource("3_ft5kt")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Lock" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 2"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 111.34302
+offset_top = 217.15565
+offset_right = 685.58795
+offset_bottom = 422.68866
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.12889135, 0.17946047)
+size_flags_horizontal = 3
+texture = ExtResource("4_rh43w")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Data Forest Text" type="Label" parent="ScrollContainer/HBoxContainer/Island 2"]
+layout_mode = 0
+offset_left = 124.506165
+offset_top = 507.6366
+offset_right = 567.5061
+offset_bottom = 590.6366
+scale = Vector2(0.28335527, 0.4570219)
+theme_override_colors/font_color = Color(0.053631708, 0.17540768, 0.2446172, 1)
+theme_override_fonts/font = SubResource("FontVariation_qj3iy")
+theme_override_font_sizes/font_size = 60
+text = "Data Forest"
+
+[node name="Island 3" type="Control" parent="ScrollContainer/HBoxContainer"]
+modulate = Color(0.581033, 0.58103293, 0.5810329, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Island" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 3"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 66.15931
+offset_top = 128.31924
+offset_right = 640.40424
+offset_bottom = 333.85223
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.09177795, 0.16407906)
+size_flags_horizontal = 3
+texture = ExtResource("3_ft5kt")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Lock" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 3"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 111.34302
+offset_top = 217.15565
+offset_right = 685.58795
+offset_bottom = 422.68866
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.12889135, 0.17946047)
+size_flags_horizontal = 3
+texture = ExtResource("4_rh43w")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Learning City" type="Label" parent="ScrollContainer/HBoxContainer/Island 3"]
+layout_mode = 0
+offset_left = 124.506165
+offset_top = 507.6366
+offset_right = 567.5061
+offset_bottom = 590.6366
+scale = Vector2(0.28335527, 0.4570219)
+theme_override_colors/font_color = Color(0.053631708, 0.17540768, 0.2446172, 1)
+theme_override_fonts/font = SubResource("FontVariation_qj3iy")
+theme_override_font_sizes/font_size = 60
+text = "Learning City"
+
+[node name="Island 4" type="Control" parent="ScrollContainer/HBoxContainer"]
+modulate = Color(0.581033, 0.58103293, 0.5810329, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Island" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 4"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 66.15931
+offset_top = 128.31924
+offset_right = 640.40424
+offset_bottom = 333.85223
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.09177795, 0.16407906)
+size_flags_horizontal = 3
+texture = ExtResource("3_ft5kt")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Lock" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 4"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 111.34302
+offset_top = 217.15565
+offset_right = 685.58795
+offset_bottom = 422.68866
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.12889135, 0.17946047)
+size_flags_horizontal = 3
+texture = ExtResource("4_rh43w")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Island 4" type="Label" parent="ScrollContainer/HBoxContainer/Island 4"]
+layout_mode = 0
+offset_left = 124.506165
+offset_top = 507.6366
+offset_right = 567.5061
+offset_bottom = 590.6366
+scale = Vector2(0.28335527, 0.4570219)
+theme_override_colors/font_color = Color(0.053631708, 0.17540768, 0.2446172, 1)
+theme_override_fonts/font = SubResource("FontVariation_qj3iy")
+theme_override_font_sizes/font_size = 60
+text = "Island 4"
+
+[node name="Island 5" type="Control" parent="ScrollContainer/HBoxContainer"]
+modulate = Color(0.581033, 0.58103293, 0.5810329, 1)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Island" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 5"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 66.15931
+offset_top = 128.31924
+offset_right = 640.40424
+offset_bottom = 333.85223
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.09177795, 0.16407906)
+size_flags_horizontal = 3
+texture = ExtResource("3_ft5kt")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Lock" type="TextureRect" parent="ScrollContainer/HBoxContainer/Island 5"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.37986496
+anchor_bottom = 0.66195226
+offset_left = 111.34302
+offset_top = 217.15565
+offset_right = 685.58795
+offset_bottom = 422.68866
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.12889135, 0.17946047)
+size_flags_horizontal = 3
+texture = ExtResource("4_rh43w")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Island 5" type="Label" parent="ScrollContainer/HBoxContainer/Island 5"]
+layout_mode = 0
+offset_left = 124.506165
+offset_top = 507.6366
+offset_right = 567.5061
+offset_bottom = 590.6366
+scale = Vector2(0.28335527, 0.4570219)
+theme_override_colors/font_color = Color(0.053631708, 0.17540768, 0.2446172, 1)
+theme_override_fonts/font = SubResource("FontVariation_qj3iy")
+theme_override_font_sizes/font_size = 60
+text = "Island 5"
+
+[connection signal="pressed" from="ScrollContainer/HBoxContainer/Island 1 (Logiv Valley)/Hidden Button" to="." method="_on_hidden_button_pressed"]

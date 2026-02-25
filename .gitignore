@@ -14,3 +14,19 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+
+# --------------------------------------------------
+# Godot export / build artifacts (DO NOT COMMIT)
+# --------------------------------------------------
+
+# Godot export output folder
+game/
+
+# iOS / Xcode export files
+*.xcframework/
+*.xcodeproj/
+*.pck
+*.a
+
+# macOS junk
+.DS_Store

@@ -1,0 +1,111 @@
+[gd_scene load_steps=9 format=3 uid="uid://colqv8nx7b62n"]
+
+[ext_resource type="Script" uid="uid://da8xinrx585m4" path="res://scripts/menu.gd" id="1_58d44"]
+[ext_resource type="Texture2D" uid="uid://brxvc3uylwrtc" path="res://assets/Ocean.png" id="1_ex7c3"]
+[ext_resource type="Texture2D" uid="uid://pa1oicde5lfv" path="res://assets/FairytaleUI.png" id="2_58d44"]
+[ext_resource type="FontFile" uid="uid://432wsskgqsa6" path="res://fonts/PeaberryBase.ttf" id="4_dcqbo"]
+[ext_resource type="Texture2D" uid="uid://cniqg56p5rx1e" path="res://assets/PastelUi.png" id="5_8boax"]
+
+[sub_resource type="FontVariation" id="FontVariation_ytr4m"]
+base_font = ExtResource("4_dcqbo")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ytvr"]
+atlas = ExtResource("5_8boax")
+region = Rect2(134, 177, 52, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g3eks"]
+atlas = ExtResource("5_8boax")
+region = Rect2(69, 241, 52, 15)
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.99935484, 0.98171926)
+script = ExtResource("1_58d44")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ex7c3")
+
+[node name="Title" type="Label" parent="TextureRect"]
+layout_mode = 0
+offset_left = 240.15495
+offset_top = 71.30348
+offset_right = 683.15497
+offset_bottom = 154.30347
+theme_override_colors/font_color = Color(0.29928127, 0.41342446, 0.61696583, 1)
+theme_override_fonts/font = SubResource("FontVariation_ytr4m")
+theme_override_font_sizes/font_size = 60
+text = "AI EXPLORERS"
+
+[node name="BtnStart" type="Button" parent="TextureRect"]
+layout_mode = 0
+offset_left = 340.21948
+offset_top = 343.27533
+offset_right = 348.21948
+offset_bottom = 351.27533
+scale = Vector2(26.340788, -4.7001514)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+
+[node name="Start Game" type="NinePatchRect" parent="TextureRect"]
+layout_mode = 0
+offset_left = 280.18076
+offset_top = 285.21393
+offset_right = 1200.1805
+offset_bottom = 707.214
+scale = Vector2(0.35958624, 0.18510178)
+texture = ExtResource("2_58d44")
+region_rect = Rect2(4, 198, 88, 21)
+
+[node name="Easy RECT" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 233.15042
+offset_top = 146.68144
+offset_right = 285.15042
+offset_bottom = 186.68144
+scale = Vector2(3.8001034, 1.960133)
+texture = SubResource("AtlasTexture_4ytvr")
+
+[node name="Easy Text" type="Label" parent="Easy RECT"]
+layout_mode = 0
+offset_left = 13.692675
+offset_top = 11.952389
+offset_right = 456.6927
+offset_bottom = 94.95238
+scale = Vector2(0.14360753, 0.27539513)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("FontVariation_ytr4m")
+theme_override_font_sizes/font_size = 60
+text = "EASY"
+
+[node name="Medium RECT" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 478.3086
+offset_top = 147.70007
+offset_right = 530.3086
+offset_bottom = 187.70007
+scale = Vector2(3.7662327, 1.9403)
+texture = SubResource("AtlasTexture_g3eks")
+
+[node name="Medium Text" type="Label" parent="Medium RECT"]
+layout_mode = 0
+offset_left = 9.830475
+offset_top = 12.599544
+offset_right = 452.83047
+offset_bottom = 95.599525
+scale = Vector2(0.14360753, 0.27539513)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("FontVariation_ytr4m")
+theme_override_font_sizes/font_size = 60
+text = "MEDIUM"
+
+[connection signal="pressed" from="TextureRect/BtnStart" to="." method="_on_btn_start_pressed"]

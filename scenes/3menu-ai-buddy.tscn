@@ -1,0 +1,542 @@
+[gd_scene load_steps=51 format=3 uid="uid://c0dvyi0jmhphn"]
+
+[ext_resource type="Script" uid="uid://c5mqhyqp7r7bh" path="res://scripts/aibuddymenu.gd" id="1_7ek2c"]
+[ext_resource type="Texture2D" uid="uid://brxvc3uylwrtc" path="res://assets/Ocean.png" id="1_bmxkh"]
+[ext_resource type="FontFile" uid="uid://432wsskgqsa6" path="res://fonts/PeaberryBase.ttf" id="2_7ek2c"]
+[ext_resource type="Texture2D" uid="uid://cti22c1idstgo" path="res://assets/Tan Box.tres" id="3_fvsp6"]
+[ext_resource type="Texture2D" uid="uid://bl8gllrvvl3dg" path="res://assets/FoxJump.png" id="4_3pf3h"]
+[ext_resource type="Texture2D" uid="uid://d0r6tvkhpm6ss" path="res://assets/IdleCatt.png" id="6_3iom4"]
+[ext_resource type="Script" uid="uid://b0q6av82fwqau" path="res://scripts/animal_idle_animation.gd" id="7_7ek2c"]
+[ext_resource type="Texture2D" uid="uid://bn42oni2y36cd" path="res://assets/TutleIdle.png" id="7_8qy6x"]
+[ext_resource type="Texture2D" uid="uid://ctevnslqwtq2i" path="res://assets/Bird Idle.png" id="8_umpk8"]
+[ext_resource type="Texture2D" uid="uid://pa1oicde5lfv" path="res://assets/FairytaleUI.png" id="9_ksnmf"]
+[ext_resource type="Texture2D" uid="uid://5v1tmvkx5ske" path="res://assets/White Textbox.tres" id="10_4yqns"]
+
+[sub_resource type="FontVariation" id="FontVariation_ytr4m"]
+base_font = ExtResource("2_7ek2c")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjek0"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8v5la"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1vcf"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd6fs"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2lj14"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43hip"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1o1rn"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fiae7"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qrrq"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fufxv"]
+atlas = ExtResource("4_3pf3h")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8yayv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mjek0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8v5la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1vcf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd6fs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2lj14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43hip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1o1rn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fiae7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qrrq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fufxv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_idvmh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3lnj6"]
+atlas = ExtResource("6_3iom4")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sy0uv"]
+atlas = ExtResource("6_3iom4")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wj3to"]
+atlas = ExtResource("6_3iom4")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33re1"]
+atlas = ExtResource("6_3iom4")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1uwv2"]
+atlas = ExtResource("6_3iom4")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8sc5"]
+atlas = ExtResource("6_3iom4")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j2j8r"]
+atlas = ExtResource("6_3iom4")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1s8ci"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3lnj6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sy0uv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wj3to")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33re1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1uwv2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8sc5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j2j8r")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dedee"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oe01x"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rx4kg"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwluv"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lrt4j"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7c2fo"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sp5fe"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmvkw"]
+atlas = ExtResource("7_8qy6x")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ky18a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dedee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oe01x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rx4kg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwluv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lrt4j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7c2fo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sp5fe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hmvkw")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52qya"]
+atlas = ExtResource("8_umpk8")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pilf6"]
+atlas = ExtResource("8_umpk8")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m4jeg"]
+atlas = ExtResource("8_umpk8")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8yee"]
+atlas = ExtResource("8_umpk8")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwomi"]
+atlas = ExtResource("8_umpk8")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ka5dx"]
+atlas = ExtResource("8_umpk8")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dipyk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52qya")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pilf6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m4jeg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8yee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xwomi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ka5dx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="FontVariation" id="FontVariation_sorxx"]
+base_font = ExtResource("2_7ek2c")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yt0e4"]
+texture = ExtResource("10_4yqns")
+
+[node name="AIBuddyMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.99935484, 0.98171926)
+script = ExtResource("1_7ek2c")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_bmxkh")
+
+[node name="Title" type="Label" parent="TextureRect"]
+layout_mode = 0
+offset_left = 246.15881
+offset_top = 15.279312
+offset_right = 689.1588
+offset_bottom = 98.279305
+theme_override_colors/font_color = Color(0.29928127, 0.41342446, 0.61696583, 1)
+theme_override_fonts/font = SubResource("FontVariation_ytr4m")
+theme_override_font_sizes/font_size = 60
+text = "AI EXPLORERS"
+
+[node name="Choose Buddy" type="Label" parent="TextureRect"]
+layout_mode = 0
+offset_left = 57.036793
+offset_top = 97.78763
+offset_right = 748.0368
+offset_bottom = 180.78761
+theme_override_colors/font_color = Color(0.3515629, 0.3515629, 0.35156286, 1)
+theme_override_fonts/font = SubResource("FontVariation_ytr4m")
+theme_override_font_sizes/font_size = 20
+text = "Choose your AI Buddy:"
+
+[node name="Type Name" type="Label" parent="TextureRect"]
+layout_mode = 0
+offset_left = 559.3609
+offset_top = 158.9049
+offset_right = 1250.3608
+offset_bottom = 241.90489
+theme_override_colors/font_color = Color(0.3515629, 0.3515629, 0.35156286, 1)
+theme_override_fonts/font = SubResource("FontVariation_ytr4m")
+theme_override_font_sizes/font_size = 20
+text = "What is your buddy's name?"
+
+[node name="Fox" type="NinePatchRect" parent="TextureRect"]
+layout_mode = 0
+offset_left = 58.037445
+offset_top = 141.58832
+offset_right = 98.037445
+offset_bottom = 181.58832
+scale = Vector2(4.3991036, 2.8818586)
+texture = ExtResource("3_fvsp6")
+region_rect = Rect2(70, 241, 52, 15)
+patch_margin_bottom = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="TextureRect/Fox"]
+layout_mode = 0
+offset_left = 5.792446
+offset_top = 4.191498
+offset_right = 517.7924
+offset_bottom = 516.1915
+scale = Vector2(0.05161962, 0.059995234)
+
+[node name="SubViewport" type="SubViewport" parent="TextureRect/Fox/SubViewportContainer"]
+transparent_bg = true
+handle_input_locally = false
+render_target_update_mode = 4
+
+[node name="Node2D" type="Node2D" parent="TextureRect/Fox/SubViewportContainer/SubViewport"]
+texture_filter = 1
+position = Vector2(256, 150)
+
+[node name="FoxAnimation" type="AnimatedSprite2D" parent="TextureRect/Fox/SubViewportContainer/SubViewport/Node2D"]
+position = Vector2(-2.4682007, 4.058197)
+scale = Vector2(16.754585, 21.35384)
+sprite_frames = SubResource("SpriteFrames_8yayv")
+frame_progress = 0.049157005
+script = ExtResource("7_7ek2c")
+
+[node name="Hidden Button Fox" type="Button" parent="TextureRect/Fox"]
+layout_mode = 0
+offset_left = 3.4119868
+offset_top = 3.888063
+offset_right = 11.41198
+offset_bottom = 11.888067
+scale = Vector2(4.1466274, 3.8370428)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_idvmh")
+
+[node name="Cat" type="NinePatchRect" parent="TextureRect"]
+layout_mode = 0
+offset_left = 259.16718
+offset_top = 142.60693
+offset_right = 299.16718
+offset_bottom = 182.60693
+scale = Vector2(4.3991036, 2.8818586)
+texture = ExtResource("3_fvsp6")
+region_rect = Rect2(70, 241, 52, 15)
+patch_margin_bottom = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="TextureRect/Cat"]
+layout_mode = 0
+offset_left = 5.792446
+offset_top = 4.191498
+offset_right = 517.7924
+offset_bottom = 516.1915
+scale = Vector2(0.05161962, 0.059995234)
+
+[node name="SubViewport" type="SubViewport" parent="TextureRect/Cat/SubViewportContainer"]
+transparent_bg = true
+handle_input_locally = false
+render_target_update_mode = 4
+
+[node name="Node2D" type="Node2D" parent="TextureRect/Cat/SubViewportContainer/SubViewport"]
+texture_filter = 1
+position = Vector2(288.78455, 289.5157)
+scale = Vector2(11.072823, 12.368181)
+
+[node name="CatAnimation" type="AnimatedSprite2D" parent="TextureRect/Cat/SubViewportContainer/SubViewport/Node2D"]
+sprite_frames = SubResource("SpriteFrames_1s8ci")
+frame = 5
+frame_progress = 0.50209844
+script = ExtResource("7_7ek2c")
+
+[node name="Hidden Button Cat" type="Button" parent="TextureRect/Cat"]
+layout_mode = 0
+offset_left = 3.4119868
+offset_top = 3.888063
+offset_right = 11.41198
+offset_bottom = 11.888067
+scale = Vector2(4.1466274, 3.8370428)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_idvmh")
+
+[node name="Turtle" type="NinePatchRect" parent="TextureRect"]
+layout_mode = 0
+offset_left = 56.03615
+offset_top = 274.0091
+offset_right = 96.03615
+offset_bottom = 314.0091
+scale = Vector2(4.3991036, 2.8818586)
+texture = ExtResource("3_fvsp6")
+region_rect = Rect2(70, 241, 52, 15)
+patch_margin_bottom = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="TextureRect/Turtle"]
+layout_mode = 0
+offset_left = 5.792446
+offset_top = 4.191498
+offset_right = 517.7924
+offset_bottom = 516.1915
+scale = Vector2(0.05161962, 0.059995234)
+
+[node name="SubViewport" type="SubViewport" parent="TextureRect/Turtle/SubViewportContainer"]
+transparent_bg = true
+handle_input_locally = false
+render_target_update_mode = 4
+
+[node name="Node2D" type="Node2D" parent="TextureRect/Turtle/SubViewportContainer/SubViewport"]
+texture_filter = 1
+position = Vector2(288.78455, 289.5157)
+scale = Vector2(11.072823, 12.368181)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="TextureRect/Turtle/SubViewportContainer/SubViewport/Node2D"]
+sprite_frames = SubResource("SpriteFrames_ky18a")
+frame_progress = 0.36787394
+script = ExtResource("7_7ek2c")
+
+[node name="Hidden Button Tutle" type="Button" parent="TextureRect/Turtle"]
+layout_mode = 0
+offset_left = 3.4119868
+offset_top = 3.888063
+offset_right = 11.41198
+offset_bottom = 11.888067
+scale = Vector2(4.1466274, 3.8370428)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_idvmh")
+
+[node name="Bird" type="NinePatchRect" parent="TextureRect"]
+layout_mode = 0
+offset_left = 260.16785
+offset_top = 275.0277
+offset_right = 300.16785
+offset_bottom = 315.0277
+scale = Vector2(4.3991036, 2.8818586)
+texture = ExtResource("3_fvsp6")
+region_rect = Rect2(70, 241, 52, 15)
+patch_margin_bottom = 2
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="TextureRect/Bird"]
+layout_mode = 0
+offset_left = 5.792446
+offset_top = 4.191498
+offset_right = 517.7924
+offset_bottom = 516.1915
+scale = Vector2(0.05161962, 0.059995234)
+
+[node name="SubViewport" type="SubViewport" parent="TextureRect/Bird/SubViewportContainer"]
+transparent_bg = true
+handle_input_locally = false
+render_target_update_mode = 4
+
+[node name="Node2D" type="Node2D" parent="TextureRect/Bird/SubViewportContainer/SubViewport"]
+texture_filter = 1
+position = Vector2(288.78455, 289.5157)
+scale = Vector2(11.072823, 12.368181)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="TextureRect/Bird/SubViewportContainer/SubViewport/Node2D"]
+sprite_frames = SubResource("SpriteFrames_dipyk")
+frame_progress = 0.7549736
+script = ExtResource("7_7ek2c")
+
+[node name="Hidden Button Bird" type="Button" parent="TextureRect/Bird"]
+layout_mode = 0
+offset_left = 3.4119868
+offset_top = 3.888063
+offset_right = 11.41198
+offset_bottom = 11.888067
+scale = Vector2(4.1466274, 3.8370428)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_idvmh")
+
+[node name="Continue Button" type="NinePatchRect" parent="TextureRect"]
+layout_mode = 0
+offset_left = 572.3694
+offset_top = 298.45602
+offset_right = 612.3694
+offset_bottom = 338.45602
+scale = Vector2(6.5818505, 1.6659844)
+texture = ExtResource("9_ksnmf")
+region_rect = Rect2(255, 455, 48, 16)
+
+[node name="Continue Text" type="Label" parent="TextureRect/Continue Button"]
+layout_mode = 0
+offset_left = 9.3997345
+offset_top = 10.9145355
+offset_right = 484.39978
+offset_bottom = 147.91454
+scale = Vector2(0.048928875, 0.1596917)
+theme_override_fonts/font = SubResource("FontVariation_sorxx")
+theme_override_font_sizes/font_size = 100
+text = "Continue"
+
+[node name="BtnContinue3" type="Button" parent="TextureRect/Continue Button"]
+layout_mode = 0
+offset_left = 2.7365396
+offset_top = 4.2799497
+offset_right = 10.73654
+offset_bottom = 12.279949
+scale = Vector2(4.36212, 3.8922465)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_idvmh")
+
+[node name="Name Entry" type="LineEdit" parent="TextureRect"]
+layout_mode = 0
+offset_left = 574.37067
+offset_top = 195.57529
+offset_right = 642.9332
+offset_bottom = 226.57529
+scale = Vector2(3.755442, 2.483786)
+theme_override_colors/font_color = Color(0.425572, 0.42557102, 0.42557138, 1)
+theme_override_styles/normal = SubResource("StyleBoxTexture_yt0e4")
+alignment = 1
+
+[connection signal="pressed" from="TextureRect/Continue Button/BtnContinue3" to="." method="_on_btn_continue_3_pressed"]

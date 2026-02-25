@@ -1,0 +1,161 @@
+[gd_scene load_steps=20 format=3 uid="uid://cr3bc20eifj0r"]
+
+[ext_resource type="Script" uid="uid://bacqm0wo7ur3v" path="res://scripts/logicvalleymenu.gd" id="1_7rye1"]
+[ext_resource type="PackedScene" uid="uid://bxxuvkyexd351" path="res://scenes/GirlObject.tscn" id="1_cpiee"]
+[ext_resource type="Texture2D" uid="uid://cy5fpx5kk8vk7" path="res://assets/tilesets/Village Bridge.png" id="1_v1f06"]
+[ext_resource type="Texture2D" uid="uid://bl8gllrvvl3dg" path="res://assets/FoxJump.png" id="3_pg58a"]
+[ext_resource type="Script" uid="uid://b0q6av82fwqau" path="res://scripts/animal_idle_animation.gd" id="4_7rye1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjek0"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8v5la"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1vcf"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd6fs"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2lj14"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43hip"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1o1rn"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fiae7"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qrrq"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fufxv"]
+atlas = ExtResource("3_pg58a")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y0yqy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mjek0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8v5la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1vcf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd6fs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2lj14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_43hip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1o1rn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fiae7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qrrq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fufxv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pg58a"]
+bg_color = Color(0.87827146, 0.7040162, 0.9703874, 1)
+
+[sub_resource type="Theme" id="Theme_pg58a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7rye1"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Logic Valley" type="Node2D"]
+script = ExtResource("1_7rye1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_v1f06")
+
+[node name="Girl" parent="." groups=["player"] instance=ExtResource("1_cpiee")]
+position = Vector2(2.9999995, -74)
+scale = Vector2(0.73286647, 0.738203)
+
+[node name="Camera2D" type="Camera2D" parent="Girl"]
+position = Vector2(5.4580383, 4.0639267)
+scale = Vector2(1, 0.9976609)
+zoom = Vector2(2, 2)
+
+[node name="Fox" type="Node2D" parent="Girl"]
+texture_filter = 1
+position = Vector2(433.9126, 302.0849)
+scale = Vector2(1.3645048, 1.3546407)
+
+[node name="FoxAnimation" type="AnimatedSprite2D" parent="Girl/Fox"]
+position = Vector2(-284.00003, -233.00002)
+scale = Vector2(1.6673666, 2.0160248)
+sprite_frames = SubResource("SpriteFrames_y0yqy")
+flip_h = true
+script = ExtResource("4_7rye1")
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = -248.0
+offset_top = -215.00003
+offset_right = -208.0
+offset_bottom = -175.00003
+scale = Vector2(3.8153477, 0.74691534)
+theme_override_styles/panel = SubResource("StyleBoxFlat_pg58a")
+
+[node name="Challenge Area" type="Label" parent="."]
+offset_left = -231.0
+offset_top = -214.0
+offset_right = -114.0
+offset_bottom = -191.0
+text = "Challenge Area"
+
+[node name="BtnChallenge" type="Button" parent="."]
+offset_left = -213.0
+offset_top = -161.0
+offset_right = -205.0
+offset_bottom = -153.0
+scale = Vector2(13.306215, 5.532076)
+theme = SubResource("Theme_pg58a")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7rye1")
+
+[node name="Panel2" type="Panel" parent="."]
+offset_left = -385.0
+offset_top = 19.0
+offset_right = -345.0
+offset_bottom = 59.0
+scale = Vector2(1.9044976, 0.6833354)
+theme_override_styles/panel = SubResource("StyleBoxFlat_pg58a")
+
+[node name="Shop" type="Label" parent="."]
+offset_left = -368.0
+offset_top = 20.000046
+offset_right = -251.0
+offset_bottom = 43.000046
+text = "Shop"
+
+[connection signal="pressed" from="BtnChallenge" to="." method="_on_btn_challenge_pressed"]
